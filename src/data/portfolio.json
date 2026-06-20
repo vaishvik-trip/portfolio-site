@@ -1,0 +1,145 @@
+{
+  "personal": {
+    "name": "Vaishvik Tripathi",
+    "role": "Software Development Engineer II (SDE II)",
+    "tagline": "AI-Driven Full Stack Engineer specializing in scalable financial systems, lending platforms, and payments",
+    "intro": "Results-driven engineer with strong ownership across frontend, backend, infrastructure, and applied AI systems. I build resilient fintech products that scale with speed, reliability, and measurable business impact.",
+    "experience": "~3 years",
+    "domain": "NBFC (Financial Systems, Lending, Payments)",
+    "location": "Mumbai, India",
+    "email": "vaishviktrips@gmail.com",
+    "phone": "+91 7651858994",
+    "linkedin": "https://www.linkedin.com/in/vaishvik-tripathi",
+    "github": "https://github.com/vaishvik-trip",
+    "resumeUrl": "https://example.com/vaishvik-tripathi-resume.pdf"
+  },
+  "about": {
+    "summary": "Software Engineer based in Mumbai focused on building AI-enabled financial platforms that are fast, reliable, and production-ready.",
+    "education": [
+      "ISC Board (Metropolitan School) - 82.25%",
+      "B.Tech in Computer Science - Symbiosis Institute of Technology (SIU)"
+    ],
+    "focusAreas": [
+      "AI-enabled full-stack development (Next.js, Spring Boot, NestJS)",
+      "Financial systems (NBFC, lending lifecycle, payments)",
+      "Applied AI for financial decision systems (OCR, LLM, ML risk analytics)",
+      "Infrastructure and MLOps foundations (Kubernetes, CI/CD, Linux)"
+    ]
+  },
+  "experience": [
+    {
+      "company": "Godrej Capital",
+      "duration": "July 2023 - Present",
+      "roles": "SDE I -> SDE II",
+      "highlights": [
+        "Built and scaled loan processing systems used by 10K+ users",
+        "Integrated Karza, Hunter, Perfios, Aadhaar verification",
+        "Developed OCR + LLM-based bank statement analyzer",
+        "Led Customer Portal revamp (AngularJS -> Next.js, Spring Boot -> NestJS)",
+        "Reduced response time for withdrawals from 1.5 minutes to ~7 seconds",
+        "Reduced transaction failures to near-zero",
+        "Automated disbursement (1 week -> near real-time)",
+        "Independently led AWS -> On-Prem migration",
+        "Set up Kubernetes and CI/CD pipelines"
+      ]
+    },
+    {
+      "company": "Skysoft Global",
+      "duration": "Jan 2023 - June 2023",
+      "roles": "SDE Trainee",
+      "highlights": [
+        "Built Django-based e-commerce platform",
+        "Reduced load time by 30%",
+        "Implemented secure payment processing",
+        "Increased user engagement by 25%"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "AI Bank Statement Analyzer",
+      "summary": "Production-grade AI pipeline for extracting and structuring unstandardized bank statement data for lending workflows.",
+      "stack": ["OCR", "LLM", "Python", "Transaction Classification", "Fintech APIs"],
+      "contributions": [
+        "Built OCR + LLM workflow to extract, normalize, and structure raw statement entries",
+        "Automated transaction classification into income, expenses, liabilities, and recurring obligations",
+        "Designed system outputs for lending risk assessment and credit profiling pipelines"
+      ],
+      "outcomes": [
+        "Significantly reduced manual analysis effort for credit teams",
+        "Improved consistency and decision accuracy in underwriting inputs"
+      ]
+    },
+    {
+      "name": "AI-Based Financial Fitness Report System",
+      "summary": "NBFC-focused intelligence engine that generates customer financial health reports from transaction behavior signals.",
+      "stack": ["Machine Learning", "LLM", "Data Pipelines", "Risk Analytics", "NBFC Workflows"],
+      "contributions": [
+        "Built report generation engine for spending patterns, savings ratio, risk indicators, and credit behavior",
+        "Integrated AI/ML models to produce actionable risk and affordability insights for credit teams",
+        "Designed output schema aligned with customer profiling and underwriting decision flows"
+      ],
+      "outcomes": [
+        "Accelerated financial profiling for loan evaluations",
+        "Improved depth and explainability of customer risk insights"
+      ]
+    },
+    {
+      "name": "AI-Based Rate Estimation System",
+      "summary": "Scalable decisioning system for dynamic interest rate estimation based on profile strength and behavioral risk factors.",
+      "stack": ["TypeScript", "Risk Scoring", "Rule Engine", "Backend Services", "Lending Analytics"],
+      "contributions": [
+        "Developed dynamic pricing logic using credit behavior, transaction history, and stability signals",
+        "Built backend orchestration for personalized rate estimation across multiple lending segments",
+        "Designed extensible decision architecture to support evolving risk-policy strategies"
+      ],
+      "outcomes": [
+        "Enabled personalized lending decisions with optimized pricing",
+        "Improved underwriting agility with production-ready scalable backend logic"
+      ]
+    },
+    {
+      "name": "Blockchain Video Sharing Portal",
+      "summary": "Production-style decentralized video platform enabling transparent copyright ownership and creator monetization.",
+      "stack": ["Solidity", "JavaScript", "IPFS", "Web3.js"],
+      "contributions": [
+        "Engineered smart contracts for rights registration, licensing workflows, and revenue-sharing logic",
+        "Built decentralized storage and retrieval flow for media using IPFS content addressing",
+        "Designed secure transaction handling for creator payouts and buyer access control"
+      ],
+      "outcomes": [
+        "Improved content ownership traceability through immutable on-chain records",
+        "Reduced dependency on centralized intermediaries for licensing operations"
+      ]
+    },
+    {
+      "name": "SKYLAMP (IoT Smart Lighting)",
+      "summary": "Low-power smart lighting platform designed for real-world deployment in distributed outdoor environments.",
+      "stack": ["LoRa", "Embedded C", "Solar Power", "IoT Telemetry"],
+      "contributions": [
+        "Led architecture design for long-range communication and low-energy operations",
+        "Designed core circuit modules for solar charging, power regulation, and sensor-based control",
+        "Implemented reliable device messaging strategy for remote command and monitoring"
+      ],
+      "outcomes": [
+        "Enabled stable operation in low-connectivity and low-power environments",
+        "Improved maintainability through modular hardware and communication design"
+      ]
+    }
+  ],
+  "skills": {
+    "Languages": ["Java", "JavaScript", "TypeScript", "Python", "SQL"],
+    "Frameworks": ["Next.js", "React", "AngularJS", "Spring Boot", "NestJS", "Django"],
+    "AI / ML": ["OCR Pipelines", "LLM Integrations", "Prompt Engineering", "Transaction Classification", "Risk Modeling"],
+    "Data and Analytics": ["Credit Profiling", "Financial Fitness Scoring", "Transaction Analytics", "Decision Intelligence"],
+    "Infrastructure and MLOps": ["Kubernetes", "Docker", "Linux", "CI/CD", "Model Deployment", "Observability"],
+    "Domain": ["Payments", "Lending Systems", "AI Underwriting"],
+    "Integrations": ["ICICI", "Razorpay", "CCAvenue", "UPI"]
+  },
+  "achievements": [
+    "Led cloud to on-prem migration",
+    "Owned complete transaction systems",
+    "Delivered high-scale fintech platforms",
+    "Improved performance and reliability drastically"
+  ]
+}
